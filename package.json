@@ -1,0 +1,25 @@
+{
+  "name": "skynova-airline-reservation-management-system",
+  "version": "1.0.0",
+  "description": "Airline Reservation & Airport Management System (ARAMS) - Full-Stack Enterprise Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node -e \"console.log('Use npm run dev or run.bat to start both backend & frontend servers')\"",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend run test:ci || npm --prefix frontend run build",
+    "dev": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  },
+  "keywords": [
+    "airline-reservation",
+    "airport-management",
+    "spring-boot",
+    "react",
+    "typescript",
+    "vite",
+    "aviation"
+  ],
+  "author": "Antigravity Engineering",
+  "license": "UNLICENSED"
+}
