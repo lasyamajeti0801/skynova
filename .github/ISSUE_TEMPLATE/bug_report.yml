@@ -1,0 +1,17 @@
+name: Bug Report
+description: Report a defect in SkyNova backend or frontend
+labels: [ "bug" ]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Affected Module
+      placeholder: e.g. booking, payment, frontend/FlightSearchPage
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps
+    validations:
+      required: true
