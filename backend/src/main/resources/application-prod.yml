@@ -1,0 +1,13 @@
+spring:
+  jpa:
+    show-sql: false
+    open-in-view: false
+  flyway:
+    enabled: true
+    validate-on-migrate: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
